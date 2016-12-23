@@ -159,7 +159,9 @@ static void dma_cache_maint_page(struct page *page, unsigned long offset,
 }
 
 ```
+outer_inv_range() and outer_clean_range() are empty on Raspberry Pi.
 
+### Cache control
 
 Raspberry Pi 1: CONFIG_CPU_V6  
 Raspberry Pi 2/3: CONFIG_CPU_V7
