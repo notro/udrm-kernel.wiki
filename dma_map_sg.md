@@ -99,6 +99,7 @@ static dma_addr_t arm_dma_map_page(struct device *dev, struct page *page,
 
 ```
 
+### Cache control
 
 [__dma_page_cpu_to_dev()](http://lxr.free-electrons.com/ident?i=__dma_page_cpu_to_dev)
 ```c
@@ -160,8 +161,6 @@ static void dma_cache_maint_page(struct page *page, unsigned long offset,
 
 ```
 outer_inv_range() and outer_clean_range() are empty on Raspberry Pi.
-
-### Cache control
 
 Raspberry Pi 1: CONFIG_CPU_V6  
 Raspberry Pi 2/3: CONFIG_CPU_V7
