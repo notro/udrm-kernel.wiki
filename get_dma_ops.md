@@ -32,8 +32,9 @@ static struct platform_device *of_platform_device_create_pdata(
 
 [of_dma_configure()](http://lxr.free-electrons.com/ident?i=of_dma_configure)
 
-Sets from Device Tree:
-- dev->archdata.dma_ops
+Sets from Device Tree (Raspberry Pi):
+- dev->archdata.dma_coherent = false;
+- dev->archdata.dma_ops = &arm_dma_ops;
 - dev->dma_pfn_offset
 
 ```c
